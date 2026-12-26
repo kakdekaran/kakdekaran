@@ -4,6 +4,7 @@ Third-year **B.Tech (AI & Data Science)** student at GH Raisoni International
 Skill Tech University, Pune — focused on **Java Backend Development**.
 
 - 💻 I build backend-focused applications with **Java, SQL and MySQL**
+- 🤖 Skilled in **AI tools, Generative AI and prompt engineering** — using AI effectively for development, research and content work
 - 🏦 Featured project: [Bank Management System](https://github.com/kakdekaran/Bank-Management_System) — a Java Swing + MySQL ATM-style banking app
 - 🎯 Looking for **Java Backend internship** opportunities
 - 📍 Pune, India
@@ -29,6 +30,7 @@ Skill Tech University, Pune — focused on **Java Backend Development**.
 
 **Languages:** Java, SQL
 **Core skills:** Java, SQL, MySQL, JDBC, HTML, CSS
+**AI skills:** Artificial Intelligence, Generative AI, Prompt Engineering, AI Tools, ChatGPT, Large Language Models (LLMs)
 **Tools:** Git, GitHub, Eclipse, MySQL Workbench
 
 ## Education
