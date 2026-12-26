@@ -17,7 +17,6 @@ Skill Tech University, Pune — focused on **Java Backend Development**.
 | [Bank Management System](https://github.com/kakdekaran/Bank-Management_System) | ATM-style banking app with signup, PIN login, deposit and withdrawal | Java Swing, MySQL, JDBC |
 | [Hostel Complaint & Maintenance Management System](https://github.com/kakdekaran/Hostel-Complaint-Maintenance-Management-System) | System for students to raise and track hostel complaints and maintenance requests | HTML, CSS |
 | [Nexus Mobility](https://github.com/kakdekaran/nexus-mobility) | Smart traffic API project, deployed on Render | JavaScript, REST API |
-| [JavaDsa](https://github.com/kakdekaran/JavaDsa) | My data structures and algorithms practice in Java | Java |
 
 ## Tech Stack
 
