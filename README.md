@@ -1,11 +1,10 @@
 # Hi, I'm Karan Kakde 👋
 
 Third-year **B.Tech (AI & Data Science)** student at GH Raisoni International
-Skill Tech University, Pune — building my way toward becoming a
-**Java Backend Developer**.
+Skill Tech University, Pune — focused on **Java Backend Development**.
 
-- 🔭 Currently completing my [Bank Management System](https://github.com/kakdekaran/Bank-Management_System) — a Java Swing + MySQL ATM-style banking app
-- 🌱 Learning **Spring Boot** and practising **DSA** daily
+- 💻 I build backend-focused applications with **Java, SQL and MySQL**
+- 🏦 Featured project: [Bank Management System](https://github.com/kakdekaran/Bank-Management_System) — a Java Swing + MySQL ATM-style banking app
 - 🎯 Looking for **Java Backend internship** opportunities
 - 📍 Pune, India
 - 📫 karankakde9323@gmail.com
@@ -29,7 +28,7 @@ Skill Tech University, Pune — building my way toward becoming a
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 **Languages:** Java, SQL
-**Currently learning:** Spring Boot, Data Structures & Algorithms
+**Core skills:** Java, SQL, MySQL, JDBC, HTML, CSS
 **Tools:** Git, GitHub, Eclipse, MySQL Workbench
 
 ## Education
@@ -38,6 +37,3 @@ Skill Tech University, Pune — building my way toward becoming a
 GH Raisoni International Skill Tech University, Wagholi, Pune
 CGPA: 8.12
 
----
-
-⭐ I build in public — one small, meaningful commit at a time.
